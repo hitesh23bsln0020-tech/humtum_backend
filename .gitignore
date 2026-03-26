@@ -1,0 +1,19 @@
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+
+# Local databases and uploads
+*.db
+uploads/
+
+# Test/cache artifacts
+.pytest_cache/
+.mypy_cache/
